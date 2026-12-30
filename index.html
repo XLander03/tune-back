@@ -5,9 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <title>Giridhar M — Founding Engineer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 </head>
 <body class="opening-active">
     <!-- Full-viewport Rewind Depth Tunnel & Speed Streaks -->
@@ -68,6 +65,13 @@
           <span class="beat-count-readout" id="beat-count-readout">NOW PLAYING</span>
           <div class="beat-pips" id="beat-pips"></div>
         </div>
+        <button type="button" class="mute-btn" id="btn-mute" aria-label="Mute sounds" aria-pressed="false">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M2.500 6.200h2.300L8 3.500v9L4.800 9.800H2.500z" fill="currentColor"/>
+            <path class="mute-waves" d="M10.300 6.200a2.600 2.600 0 0 1 0 3.600M12.200 4.400a5.200 5.200 0 0 1 0 7.200"/>
+            <path class="mute-cross" d="m10.500 6.300 3.400 3.400m0-3.400-3.400 3.400"/>
+          </svg>
+        </button>
       </header>
 
       <!-- Main Chassis: Left Hi-Fi Wing | Sapphire Display | Right Hi-Fi Wing -->
@@ -193,6 +197,6 @@
     </div>
   </div>
 
-  <script type="module" src="/src/main.js"></script>
+  <script type="module" src="/src/main.ts"></script>
 </body>
 </html>

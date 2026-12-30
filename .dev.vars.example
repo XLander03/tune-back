@@ -1,0 +1,3 @@
+# Copy to .dev.vars for live replies. Leave the key empty and Spool uses his built-in questions.
+# The model, daily limit and allowed origins are in cloudflare.config.ts.
+ANTHROPIC_API_KEY=
